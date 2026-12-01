@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.log
+*.tmp
+.DS_Store
+*.json.tmp
+manifest_snapshot.txt
+uheh_unified_telemetry.csv
+deep_sea_production_log.csv
